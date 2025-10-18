@@ -12,10 +12,12 @@ Task-2/ — Recon, Nmap & vulnerability scans
 Task-3/ — Web app attacks (SQLi, XSS, CSRF) + fixes
 Task-4/ — Exploitation, post-exploitation, hardening
 Task-5/ — Capstone project, SIEM demo, incident response
+
 Key Deliverables
 Scan & pentest reports (screenshots & notes)
 Scripts used during testing
 Demo videos (https://www.linkedin.com/in/hardik-silswal-b1142b253/)
 Final capstone report & 12-min presentation
+
 Typical tools used:
 Kali, Metasploitable, DVWA, Nmap, Wireshark, Burp Suite, Metasploit, OpenVAS/Nessus, ELK.
